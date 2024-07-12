@@ -1,1 +1,1 @@
-Welcome to the workflow wiki!
+Welcome to the wiki!
